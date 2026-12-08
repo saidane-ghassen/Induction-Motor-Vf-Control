@@ -1,0 +1,30 @@
+﻿# MATLAB / Simulink
+*.asv
+*.m~
+*.slxc
+slprj/
+codegen/
+*_ert_rtw/
+*_grt_rtw/
+*.mexw64
+*.mexw32
+*.mexa64
+*.mexmaci64
+*.p
+*.autosave
+*.bak
+*.orig
+*.tmp
+*.log
+*.cache
+
+# Simulation output and generated artifacts
+*.mat
+*.mdl.r*
+*.slx.r*
+*.sldd~
+*.sldd.autosave
+
+# MATLAB preferences and local workspace state
+.matlab/
+.Rhistory
